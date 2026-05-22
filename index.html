@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EMITELEC — Entreprise de Maintenance Industriel Technique et Electrique. Installation, maintenance, climatisation, solaire et bien plus.">
+  <title>EMITELEC — Expertise Électrique & Industrielle</title>
+  <!-- Google Fonts : Barlow Condensed (titres) + Barlow (corps) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ====================================================
+     NAVBAR
+===================================================== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#accueil" class="nav-logo">
+      <img src="assets/logo.png" alt="EMITELEC Logo">
+      <div>
+        <div class="nav-logo-text">EMIT<span>ELEC</span></div>
+        <div class="nav-logo-tagline">Technique & Électrique</div>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pourquoi">À propos</a></li>
+      <li><a href="#chiffres">Chiffres</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn btn-primary nav-cta">
+      Demander un devis
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+
+    <button class="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu">
+  <a href="#accueil">Accueil</a>
+  <a href="#services">Services</a>
+  <a href="#pourquoi">À propos</a>
+  <a href="#chiffres">Chiffres clés</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn-primary">Demander un devis</a>
+</div>
+
+
+<!-- ====================================================
+     HERO
+===================================================== -->
+<section class="hero" id="accueil">
+  <div class="hero-bg"></div>
+
+  <div class="container hero-content">
+    <div class="hero-badge">⚡ Expert en Solutions Électriques</div>
+
+    <h1>
+      PUISSANCE<br>
+      <span class="accent">&amp;</span>
+      <span class="stroke">PRÉCISION</span>
+    </h1>
+
+    <p class="hero-sub">
+      EMITELEC conçoit, installe et maintient vos infrastructures électriques et industrielles.
+      De l'audit au dépannage, nous intervenons avec rigueur et réactivité.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-primary">
+        Demander un devis gratuit
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#services" class="btn btn-outline">Nos services</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">Découvrir</div>
+
+  <!-- Stats Strip -->
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-num">10+</div>
+      <div class="hero-stat-label">Années d'expérience</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">100+</div>
+      <div class="hero-stat-label">Projets réalisés</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">95%</div>
+      <div class="hero-stat-label">Clients satisfaits</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">24h</div>
+      <div class="hero-stat-label">Délai d'intervention</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     SERVICES
+===================================================== -->
+<section class="services section-pad" id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <span class="section-label">Ce que nous faisons</span>
+      <h2 class="section-title">Nos <span>Services</span></h2>
+      <p class="section-sub">Des solutions complètes pour tous vos besoins électriques et industriels, réalisées par des techniciens certifiés.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 01 Installation électrique -->
+      <div class="service-card reveal reveal-delay-1">
+        <span class="service-num">01</span>
+        <img src="assets/icons/installation.svg" alt="Installation électrique" class="service-icon">
+        <h3 class="service-title">Installation Électrique</h3>
+        <p class="service-desc">Conception et mise en œuvre de systèmes électriques résidentiels, commerciaux et industriels conformes aux normes NFC 15-100.</p>
+        <button class="service-btn" data-service="installation">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 02 Maintenance industrielle -->
+      <div class="service-card reveal reveal-delay-2">
+        <span class="service-num">02</span>
+        <img src="assets/icons/maintenance.svg" alt="Maintenance industrielle" class="service-icon">
+        <h3 class="service-title">Maintenance Industrielle</h3>
+        <p class="service-desc">Programmes de maintenance préventive et corrective pour garantir la continuité de vos équipements industriels et réduire les arrêts.</p>
+        <button class="service-btn" data-service="maintenance">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 03 Froid & Climatisation -->
+      <div class="service-card reveal reveal-delay-3">
+        <span class="service-num">03</span>
+        <img src="assets/icons/froid.svg" alt="Froid et climatisation" class="service-icon">
+        <h3 class="service-title">Froid & Climatisation</h3>
+        <p class="service-desc">Installation, entretien et dépannage de systèmes de climatisation, chambres froides et équipements frigorifiques industriels.</p>
+        <button class="service-btn" data-service="froid">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 04 Câblage TGBT -->
+      <div class="service-card reveal reveal-delay-4">
+        <span class="service-num">04</span>
+        <img src="assets/icons/tgbt.svg" alt="Câblage TGBT" class="service-icon">
+        <h3 class="service-title">Câblage TGBT</h3>
+        <p class="service-desc">Conception et câblage de Tableaux Généraux Basse Tension adaptés à vos puissances et exigences de protection électrique.</p>
+        <button class="service-btn" data-service="tgbt">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 05 Installation solaire -->
+      <div class="service-card reveal reveal-delay-5">
+        <span class="service-num">05</span>
+        <img src="assets/icons/solaire.svg" alt="Installation solaire" class="service-icon">
+        <h3 class="service-title">Installation Solaire</h3>
+        <p class="service-desc">Etude, fourniture et installation de centrales photovoltaïques on-grid et off-grid pour particuliers, entreprises et industries.</p>
+        <button class="service-btn" data-service="solaire">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 06 Dépannage électrique -->
+      <div class="service-card reveal reveal-delay-6">
+        <span class="service-num">06</span>
+        <img src="assets/icons/depannage.svg" alt="Dépannage électrique" class="service-icon">
+        <h3 class="service-title">Dépannage Électrique</h3>
+        <p class="service-desc">Intervention rapide 24h/7j pour tout dépannage électrique d'urgence : pannes, court-circuits, surcharges, disjoncteurs, etc.</p>
+        <button class="service-btn" data-service="depannage">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 07 Travaux industriels -->
+      <div class="service-card reveal reveal-delay-7">
+        <span class="service-num">07</span>
+        <img src="assets/icons/travaux.svg" alt="Travaux industriels" class="service-icon">
+        <h3 class="service-title">Travaux Industriels</h3>
+        <p class="service-desc">Réalisation de travaux électromécaniques, montage d'équipements industriels, automatisation et mise en service sur site.</p>
+        <button class="service-btn" data-service="travaux">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 08 Audit électrique -->
+      <div class="service-card reveal reveal-delay-8">
+        <span class="service-num">08</span>
+        <img src="assets/icons/audit.svg" alt="Audit électrique" class="service-icon">
+        <h3 class="service-title">Audit Électrique</h3>
+        <p class="service-desc">Diagnostic complet de votre installation électrique : conformité, sécurité, efficacité énergétique et recommandations d'optimisation.</p>
+        <button class="service-btn" data-service="audit">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- 09 Systèmes énergétiques -->
+      <div class="service-card reveal reveal-delay-9">
+        <span class="service-num">09</span>
+        <img src="assets/icons/energie.svg" alt="Systèmes énergétiques" class="service-icon">
+        <h3 class="service-title">Systèmes Énergétiques</h3>
+        <p class="service-desc">Conception de solutions hybrides : groupe électrogène, onduleurs, batteries de stockage et systèmes de gestion d'énergie intelligents.</p>
+        <button class="service-btn" data-service="energie">
+          Demander ce service
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5C300" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     POURQUOI NOUS
+===================================================== -->
+<section class="why-us section-pad" id="pourquoi">
+  <div class="container">
+    <div class="why-layout">
+
+      <!-- Visuel gauche -->
+      <div class="why-visual reveal">
+        <div class="why-image-frame">
+          <img src="assets/photos/equipe.jpg" alt="Équipe EMITELEC au travail" onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg, #1A1A1A 0%, #2A2A2A 100%)'">
+          <!-- Placeholder SVG si pas d'image -->
+          <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.15" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+            <path d="M200 60 L230 140 L310 140 L248 185 L270 265 L200 220 L130 265 L152 185 L90 140 L170 140 Z" stroke="#F5C300" stroke-width="2" fill="none"/>
+            <circle cx="200" cy="150" r="80" stroke="#F5C300" stroke-width="1" fill="none" stroke-dasharray="8 4" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="why-badge-float">
+          <span class="num">5+</span>
+          <span class="lbl">Ans d'expertise</span>
+        </div>
+      </div>
+
+      <!-- Contenu droit -->
+      <div class="why-content reveal reveal-delay-2">
+        <span class="section-label">Pourquoi nous choisir</span>
+        <h2 class="section-title">L'Excellence<br><span>Électrique</span></h2>
+        <p class="section-sub">Depuis plus de 10 ans, EMITELEC s'impose comme un partenaire de confiance pour les particuliers, entreprises et industriels en quête de fiabilité.</p>
+
+        <div class="why-args">
+
+          <div class="why-arg">
+            <div class="why-arg-icon">⚡</div>
+            <div>
+              <h4>Expertise Certifiée</h4>
+              <p>Nos techniciens sont formés et habilités selon les normes électriques en vigueur. Chaque intervention est réalisée dans le respect total des réglementations de sécurité.</p>
+            </div>
+          </div>
+
+          <div class="why-arg">
+            <div class="why-arg-icon">🚨</div>
+            <div>
+              <h4>Réactivité 24h/7j</h4>
+              <p>Une urgence électrique ne s'annonce pas. Nos équipes sont mobilisables à toute heure pour intervenir rapidement et minimiser vos temps d'arrêt.</p>
+            </div>
+          </div>
+
+          <div class="why-arg">
+            <div class="why-arg-icon">🏆</div>
+            <div>
+              <h4>Certifications & Normes</h4>
+              <p>EMITELEC est certifiée et opère en conformité avec les normes ISO, NFC 15-100 et toutes les réglementations électriques locales et internationales.</p>
+            </div>
+          </div>
+
+          <div class="why-arg">
+            <div class="why-arg-icon">📋</div>
+            <div>
+              <h4>Devis Gratuit & Transparent</h4>
+              <p>Nous vous soumettons une étude technique détaillée sans frais ni engagement. Nos prix sont clairs, sans surprise ni coût caché.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     CHIFFRES CLÉS
+===================================================== -->
+<section class="stats" id="chiffres">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-num">
+          <span data-count="500" data-suffix="">0</span><span class="stat-suffix">+</span>
+        </div>
+        <div class="stat-label">Projets Réalisés</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">
+          <span data-count="10" data-suffix="">0</span><span class="stat-suffix">+</span>
+        </div>
+        <div class="stat-label">Années d'Expérience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">
+          <span data-count="98" data-suffix="">0</span><span class="stat-suffix">%</span>
+        </div>
+        <div class="stat-label">Clients Satisfaits</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">
+          <span data-count="9" data-suffix="">0</span>
+        </div>
+        <div class="stat-label">Services Proposés</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     FORMULAIRE DE CONTACT
+===================================================== -->
+<section class="contact section-pad" id="contact">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Infos gauche -->
+      <div class="contact-info reveal">
+        <span class="section-label">Travaillons ensemble</span>
+        <h2 class="section-title">Demandez votre<br><span>Devis Gratuit</span></h2>
+        <p>Décrivez votre projet électrique ou industriel. Notre équipe technique vous contacte sous 24h avec une étude personnalisée et un devis sans engagement.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div class="contact-detail-text">
+              <strong>Adresse</strong>
+              <span>Sénégal,Dakar, Cité Fadia</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📞</div>
+            <div class="contact-detail-text">
+              <strong>Téléphone</strong>
+              <span>+221 772431276</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">✉️</div>
+            <div class="contact-detail-text">
+              <strong>Email</strong>
+              <span>contact@emitelec.com</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🕐</div>
+            <div class="contact-detail-text">
+              <strong>Disponibilité</strong>
+              <span>Lun–Sam 8h–19h · Urgences 24h/7j</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire droit -->
+      <div class="reveal reveal-delay-2">
+
+        <!-- Sélection visuelle du service -->
+        <div class="service-selector">
+          <span class="service-selector-label">Service concerné</span>
+          <div class="service-chips">
+            <div class="chip" data-service="installation">Installation</div>
+            <div class="chip" data-service="maintenance">Maintenance</div>
+            <div class="chip" data-service="froid">Climatisation</div>
+            <div class="chip" data-service="tgbt">TGBT</div>
+            <div class="chip" data-service="solaire">Solaire</div>
+            <div class="chip" data-service="depannage">Dépannage</div>
+            <div class="chip" data-service="travaux">Travaux</div>
+            <div class="chip" data-service="audit">Audit</div>
+            <div class="chip" data-service="energie">Énergie</div>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="nom">Nom complet *</label>
+              <input type="text" id="nom" name="nom" placeholder="Jean Dupont" autocomplete="name">
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="telephone">Téléphone *</label>
+              <input type="tel" id="telephone" name="telephone" placeholder="+221 772431276" autocomplete="tel">
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group full">
+              <label for="email">Adresse email *</label>
+              <input type="email" id="email" name="email" placeholder="jean@exemple.com" autocomplete="email">
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group full">
+              <label for="service-select">Service souhaité</label>
+              <select id="service-select" name="service">
+                <option value="">— Sélectionner un service —</option>
+                <option value="installation">Installation Électrique</option>
+                <option value="maintenance">Maintenance Industrielle</option>
+                <option value="froid">Froid & Climatisation</option>
+                <option value="tgbt">Câblage TGBT</option>
+                <option value="solaire">Installation Solaire</option>
+                <option value="depannage">Dépannage Électrique</option>
+                <option value="travaux">Travaux Industriels</option>
+                <option value="audit">Audit Électrique</option>
+                <option value="energie">Systèmes Énergétiques</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Décrivez votre besoin *</label>
+              <textarea id="message" name="message" placeholder="Décrivez votre projet, la superficie, les contraintes particulières..."></textarea>
+              <span class="form-error"></span>
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+            Envoyer ma demande
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4z"/></svg>
+          </button>
+        </form>
+
+        <!-- Message succès -->
+        <div class="form-success">
+          <div style="font-size:3rem; margin-bottom:16px;">⚡</div>
+          <h3>Demande envoyée !</h3>
+          <p>Merci pour votre confiance. Notre équipe technique vous contactera sous 24h avec une proposition adaptée à votre projet.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     FOOTER
+===================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#accueil" class="nav-logo">
+          <img src="assets/logo.png" alt="EMITELEC" style="height:46px;">
+          <div>
+            <div class="nav-logo-text">EMIT<span>ELEC</span></div>
+            <div class="nav-logo-tagline">Technique & Électrique</div>
+          </div>
+        </a>
+        <p>Entreprise de Maintenance Industriel Technique et Électrique. Votre partenaire de confiance pour toutes vos installations et interventions électriques.</p>
+        <!--<div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M20.52 3.449C12.831-3.984.106 1.407.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.695 1.447h.005c9.975 0 18.11-8.103 18.11-18.073-.01-4.83-1.88-9.368-5.626-12.773z"/></svg>
+          </a>
+        </div>-->
+      </div>
+
+      <!-- Services -->
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Installation Électrique</a></li>
+          <li><a href="#services">Maintenance Industrielle</a></li>
+          <li><a href="#services">Froid & Climatisation</a></li>
+          <li><a href="#services">Câblage TGBT</a></li>
+          <li><a href="#services">Installation Solaire</a></li>
+          <li><a href="#services">Dépannage Électrique</a></li>
+        </ul>
+      </div>
+
+      <!-- Entreprise -->
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#pourquoi">À propos d'EMITELEC</a></li>
+          <li><a href="#chiffres">Nos chiffres clés</a></li>
+          <li><a href="#services">Tous nos services</a></li>
+          <li><a href="#contact">Nous contacter</a></li>
+          <li><a href="#contact">Devis gratuit</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+221772431276">📞 +221 772431276</a></li>
+          <li><a href="mailto:contact@emitelec.com">✉️ contact@emitelec.com</a></li>
+          <li><a href="#">📍 Sénégal,Dakar, Cité Fadia</a></li>
+          <li><a href="#">🕐 Lun–Sam 8h–19h</a></li>
+          <li><a href="#contact">🚨 Urgences 24h/7j</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 <span>EMITELEC</span> — Tous droits réservés. Entreprise de Maintenance Industriel Technique et Électrique.</p>
+      <p>Conçu par <span>⚡</span> Mouhamadou fode Barry</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
